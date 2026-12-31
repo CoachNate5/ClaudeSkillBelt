@@ -1,1 +1,13 @@
-
+{
+  "name": "claude-skill-belt",
+  "owner": {
+    "name": "CoachNate5"
+  },
+  "plugins": [
+    {
+      "name": "coding-token-savers",
+      "source": "./CodingTokenSavers",
+      "description": "Token-saving skills for coding workflows (caveman, graphify, headroom, ponytail)"
+    }
+  ]
+}
